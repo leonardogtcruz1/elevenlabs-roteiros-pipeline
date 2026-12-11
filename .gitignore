@@ -1,0 +1,34 @@
+# Segredos e ambiente
+.env
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# Saídas e dados de trabalho
+entregas/
+dublagens/
+briefing.json
+PENDENCIAS.md
+docs/
+roteiros.json
+_docx_extract/
+_clean.txt
+
+# macOS
+.DS_Store
+
+# Claude Code — configuração pessoal (o /entrega em .claude/commands/ é versionado)
+.claude/settings.local.json
+
+# Materiais do cliente em input/ (mantém só a estrutura e os READMEs)
+input/**/*.pdf
+input/**/*.docx
+input/**/*.doc
+input/**/*.txt
+input/**/*.mp4
+input/**/*.mov
+input/**/*.png
+input/**/*.jpg
+input/**/*.jpeg

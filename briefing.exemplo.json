@@ -1,0 +1,13 @@
+{
+  "cliente": "tintas_exemplo",
+  "produto": "Tinta Externa Premium",
+  "ficha_tecnica": "Tinta acrílica premium para áreas externas. Diferenciais: alta cobertura (rende até 14m²/litro por demão), secagem rápida (2h ao toque), acabamento acetinado, resistência a sol e chuva por até 10 anos. Disponível em 24 cores.",
+  "quantidade": 5,
+  "campanha": "Campanha de Verão",
+  "publico_alvo": "Consumidor final (residencial), não profissionais da pintura",
+  "tom": "Curiosidade e urgência, linguagem de conversa entre amigos",
+  "regras_imagem": "Somente imagens de aplicação do produto (rolo, trincha, lata, parede sendo pintada, acabamento). Sem intempérie, sem texto na tela, sem POV.",
+  "evitar": "Não fazer conteúdo de teste/comparação de produto. Não usar POV. Não usar linguagem técnica voltada ao pintor profissional.",
+  "data": "2026-06-08",
+  "voice_id": ""
+}
